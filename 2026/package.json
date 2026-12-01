@@ -11,5 +11,8 @@
   "packageManager": "pnpm@10.27.0",
   "devDependencies": {
     "@biomejs/biome": "^2.6.9"
+  },
+  "dependencies": {
+    "@datastructures-js/priority-queue": "^6.4.0"
   }
 }

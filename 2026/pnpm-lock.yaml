@@ -7,6 +7,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      '@datastructures-js/priority-queue':
+        specifier: ^6.4.0
+        version: 6.4.0
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.9
@@ -83,6 +87,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@datastructures-js/heap@4.3.7':
+    resolution: {integrity: sha512-Dx4un7Uj0dVxkfoq4RkpzsY2OrvNJgQYZ3n3UlGdl88RxxdHd7oTi21/l3zoxUUe0sXFuNUrfmWqlHzqnoN6Ug==}
+
+  '@datastructures-js/priority-queue@6.4.0':
+    resolution: {integrity: sha512-m07hIOpbPC4kE5SPtOwVcS6Sm3xhvhXiQy1qmATavYljeBqokvpWbBq+Tf3GtRLbiLJCOx1S7inWjrFihueu6A==}
+
 snapshots:
 
   '@biomejs/biome@2.6.9':
@@ -127,3 +137,9 @@ snapshots:
 
   '@biomejs/cli-win32-x64@2.6.9':
     optional: true
+
+  '@datastructures-js/heap@4.3.7': {}
+
+  '@datastructures-js/priority-queue@6.4.0':
+    dependencies:
+      '@datastructures-js/heap': 4.3.7
