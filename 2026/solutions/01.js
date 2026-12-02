@@ -5,7 +5,10 @@ import {
 } from "@datastructures-js/priority-queue";
 
 function solution1and2() {
-  const input = readFileSync("../input/01.txt", "utf8").trimEnd();
+  const input = readFileSync(
+    new URL("../input/01.txt", import.meta.url),
+    "utf8",
+  ).trimEnd();
   const lines = input.split("\n");
 
   const map = new Map();
