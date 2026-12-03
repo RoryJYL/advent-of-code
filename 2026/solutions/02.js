@@ -1,8 +1,4 @@
 import { readFileSync } from "node:fs";
-import {
-  MaxPriorityQueue,
-  MinPriorityQueue,
-} from "@datastructures-js/priority-queue";
 
 const PATH = "roygbv";
 const LENGTH = PATH.length;
